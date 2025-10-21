@@ -1,14 +1,40 @@
-# Bienvenidos a mi GitHub
+# 👋 ¡Hola! Soy Alex
 
-¡Hola, me llamo Alex! y soy un programador front-end en búsqueda laboral.
+Soy **desarrollador Front-End**, actualmente me centro en trabajar con **TypeScript**, **React**, **Vite** y **Vitest**.
+Me interesan las interfaces **eficientes**, **accesibles** y **accesibles**, la **experiencia de usuario**, aplicar **buenas prácticas** y crear **código limpio y mantenible**.
 
-No tengo mucho contenido por aquí, la razón: me daba miedo subir código mal hecho, un proyecto mal configurado...
-Pero estoy bastante contento de tener entre manos un proyecto personal que creo que puede ser interesante para mi y para los demás, así que ya es hora de subir contenido.
 
-Ese proyecto es [Directly](https://github.com/gatofeli/directly).
-Es un proyecto que me está ayudando mucho a aprender y crecer como desarrollador. No es el primer proyecto que intento llevar a cabo, pero sí es uno que es factible para que lo desarrolle una sola persona.
-Los demás proyectos me ayudaron mucho a en mi crecimiento pero eran demasiado complejos para la experiencia que tenía entonces.
+## Sobre mí
 
-Si quieres contactar conmigo te dejo mi [Linkedin](https://www.linkedin.com/in/alejandro-aranda-muñoz-8ba8a9277)
+-  Actualmente me encuentro en búsqueda de **nuevas oportunidades profesionales** en el área del desarrollo Front-End.
+-  Me gusta aprender continuamente y trabajar en proyectos que puedan ser útiles para otras personas.
+-  Valoro la **organización**, las **convenciones de código** y el trabajo orientado a la **calidad**.  
 
-y si has llegado hasta aquí, muchas gracias por leerme.
+
+## Proyecto
+
+### [Directly](https://github.com/gatofeli/directly)
+Proyecto personal con el que estoy profundizando en el uso de **TypeScript**, **React**, el testing con **Vitest**, y la aplicación de buenas prácticas en el desarrollo Front-End.  
+Mi objetivo con este proyecto es seguir aprendiendo, mejorar como desarrollador y crear algo que también le pueda resultar útil a otras personas.
+
+
+## Tecnologías y herramientas
+
+**Lenguajes y frameworks:**  
+`CSS` , `HTML` , `JavaScript` , `TypeScript` , `React` , `Vite`
+
+**Testing y calidad:**  
+`Vitest`
+
+**Entorno y herramientas:**  
+`Git` , `npm` , `fnm` , `VS Code` , `Terminal` , `Obsidian`
+
+
+## Contacto
+
+🔹 [LinkedIn](https://www.linkedin.com/in/alejandro-aranda-muñoz-8ba8a9277)  
+🔹 [GitHub](https://github.com/gatofeli)
+
+---
+
+*Gracias por visitar mi perfil y por tu interés en mi trabajo.*
